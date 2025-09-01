@@ -44,23 +44,23 @@ export function HeliosMenu() {
       >
         <DropdownMenuLabel className="font-normal">Platform</DropdownMenuLabel>
         <DropdownMenuGroup>
-          <DropdownMenuLink href="https://helios.finance/">Website</DropdownMenuLink>
-          <DropdownMenuLink href="https://app.helios.finance/">Main App</DropdownMenuLink>
-          <DropdownMenuLink href="https://helios.finance/about">About</DropdownMenuLink>
-          <DropdownMenuLink href="https://blog.helios.finance/">Blog</DropdownMenuLink>
+          <DropdownMenuLink href="https://heliosfinance.xyz/">Website</DropdownMenuLink>
+          <DropdownMenuLink href="https://app.heliosfinance.xyz/">Main App</DropdownMenuLink>
+          <DropdownMenuLink href="https://heliosfinance.xyz/about">About</DropdownMenuLink>
+          <DropdownMenuLink href="https://blog.heliosfinance.xyz/">Blog</DropdownMenuLink>
         </DropdownMenuGroup>
         <DropdownMenuLabel className="font-normal">Protocol</DropdownMenuLabel>
         <DropdownMenuGroup>
-          <DropdownMenuLink href="https://governance.helios.finance/">Governance</DropdownMenuLink>
-          <DropdownMenuLink href="https://rewards.helios.finance/">Rewards</DropdownMenuLink>
-          <DropdownMenuLink href="https://forum.helios.finance/">Forum</DropdownMenuLink>
+          <DropdownMenuLink href="https://governance.heliosfinance.xyz/">Governance</DropdownMenuLink>
+          <DropdownMenuLink href="https://rewards.heliosfinance.xyz/">Rewards</DropdownMenuLink>
+          <DropdownMenuLink href="https://forum.heliosfinance.xyz/">Forum</DropdownMenuLink>
           <DropdownMenuSub>
             <DropdownMenuSubTrigger className="text-tertiary-foreground py-1">Documentation</DropdownMenuSubTrigger>
             <DropdownMenuPortal>
               <DropdownMenuSubContent>
-                <DropdownMenuLink href="https://docs.helios.finance/addresses">Addresses</DropdownMenuLink>
+                <DropdownMenuLink href="https://docs.heliosfinance.xyz/addresses">Addresses</DropdownMenuLink>
                 <DropdownMenuLink href={RISKS_DOCUMENTATION}>Risks</DropdownMenuLink>
-                <DropdownMenuLink href="https://docs.helios.finance/">More...</DropdownMenuLink>
+                <DropdownMenuLink href="https://docs.heliosfinance.xyz/">More...</DropdownMenuLink>
               </DropdownMenuSubContent>
             </DropdownMenuPortal>
           </DropdownMenuSub>

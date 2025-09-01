@@ -6,7 +6,7 @@ export const APP_DETAILS = {
   // NOTE: Should always match the title in `index.html` (won't break anything, but should be correct)
   name: import.meta.env.VITE_APP_TITLE || "Helios Finance",
   description: "Decentralized lending and borrowing platform",
-  url: "https://helios.finance",
+  url: "https://heliosfinance.xyz",
   icon: "/favicon.svg",
 };
 
@@ -18,9 +18,9 @@ export const DEFAULT_CHAIN = plumeMainnet;
 
 export const TRANSACTION_DATA_SUFFIX = "0x117E"; // (L I T E)
 
-export const TERMS_OF_USE = "https://helios.finance/terms";
-export const RISKS_DOCUMENTATION = "https://docs.helios.finance/risks/";
-export const ADDRESSES_DOCUMENTATION = "https://docs.helios.finance/addresses";
+export const TERMS_OF_USE = "https://heliosfinance.xyz/terms";
+export const RISKS_DOCUMENTATION = "https://docs.heliosfinance.xyz/risks/";
+export const ADDRESSES_DOCUMENTATION = "https://docs.heliosfinance.xyz/addresses";
 export const SHARED_LIQUIDITY_DOCUMENTATION = "https://docs.morpho.org/build/borrow/concepts/public-allocator";
 
 export const BANNERS: Record<keyof Deployments, { color: string; text: ReactNode }> = {};

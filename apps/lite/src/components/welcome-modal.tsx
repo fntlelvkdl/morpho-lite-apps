@@ -29,7 +29,7 @@ export function WelcomeModal() {
             <br />
             This streamlined app gives you access to core features—supply in vaults and borrow from markets—with a focus
             on simplicity and efficiency. Learn more{" "}
-            <a className="underline" href="https://helios.finance/about" rel="noopener noreferrer" target="_blank">
+            <a className="underline" href="https://heliosfinance.xyz/about" rel="noopener noreferrer" target="_blank">
               here
             </a>
             .

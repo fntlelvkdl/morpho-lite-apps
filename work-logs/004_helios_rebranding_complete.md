@@ -16,13 +16,13 @@ Successfully rebranded the Morpho Lite Apps project to Helios Finance, including
 - **APP_DETAILS** in `constants.tsx`:
   - Name: "Helios Finance"
   - Description: "Decentralized lending and borrowing platform"
-  - URL: "https://helios.finance"
+  - URL: "https://heliosfinance.xyz"
 
 ### 3. Documentation Links
 
-- Terms of Use: `https://helios.finance/terms`
-- Risks Documentation: `https://docs.helios.finance/risks/`
-- Addresses Documentation: `https://docs.helios.finance/addresses`
+- Terms of Use: `https://heliosfinance.xyz/terms`
+- Risks Documentation: `https://docs.heliosfinance.xyz/risks/`
+- Addresses Documentation: `https://docs.heliosfinance.xyz/addresses`
 
 ### 4. UI Components
 
@@ -34,7 +34,7 @@ Successfully rebranded the Morpho Lite Apps project to Helios Finance, including
   - Updated menu structure:
     - Platform: Website, Main App, About, Blog
     - Protocol: Governance, Rewards, Forum, Documentation, Terms
-  - All links updated to helios.finance domain
+  - All links updated to heliosfinance.xyz domain
 
 #### Welcome Modal
 
