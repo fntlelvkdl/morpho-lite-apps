@@ -1,5 +1,3 @@
-import WordmarkSvg from "@morpho-org/uikit/assets/morpho-horizontal-lite.svg?react";
-import MorphoSvg from "@morpho-org/uikit/assets/morpho.svg?react";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -15,7 +13,8 @@ import {
 import { ChevronDown } from "lucide-react";
 import { ReactNode } from "react";
 
-import { ADDRESSES_DOCUMENTATION, RISKS_DOCUMENTATION, TERMS_OF_USE } from "@/lib/constants";
+import { HeliosLogo } from "@/components/helios-logo";
+import { RISKS_DOCUMENTATION, TERMS_OF_USE } from "@/lib/constants";
 
 function DropdownMenuLink({ children, href }: { children: ReactNode; href: string }) {
   return (
@@ -25,37 +24,38 @@ function DropdownMenuLink({ children, href }: { children: ReactNode; href: strin
   );
 }
 
-export function MorphoMenu() {
+export function HeliosMenu() {
   return (
     <DropdownMenu>
       <DropdownMenuTrigger asChild>
-        <div className="flex cursor-pointer items-center gap-1">
-          <WordmarkSvg height={24} className="hidden md:block" />
-          <ChevronDown className="hidden h-4 w-4 md:block" />
-          <MorphoSvg height={24} width={24} className="md:hidden" />
+        <div className="text-primary-foreground flex cursor-pointer items-center gap-2">
+          <div className="flex items-center gap-2">
+            <HeliosLogo size={28} />
+            <span className="hidden text-lg font-bold md:block">Helios Finance</span>
+          </div>
+          <ChevronDown className="h-4 w-4" />
         </div>
       </DropdownMenuTrigger>
       <DropdownMenuContent sideOffset={30} alignOffset={0} align="start" className="bg-card w-56 rounded-2xl p-2">
-        <DropdownMenuLabel className="font-normal">Company</DropdownMenuLabel>
+        <DropdownMenuLabel className="font-normal">Platform</DropdownMenuLabel>
         <DropdownMenuGroup>
-          <DropdownMenuLink href="https://morpho.org/">Morpho.org</DropdownMenuLink>
-          <DropdownMenuLink href="https://app.morpho.org/">Full App</DropdownMenuLink>
-          <DropdownMenuLink href="https://morpho.org/jobs">Career</DropdownMenuLink>
-          <DropdownMenuLink href="https://blog.morpho.org/">Blog</DropdownMenuLink>
+          <DropdownMenuLink href="https://helios.finance/">Website</DropdownMenuLink>
+          <DropdownMenuLink href="https://app.helios.finance/">Main App</DropdownMenuLink>
+          <DropdownMenuLink href="https://helios.finance/about">About</DropdownMenuLink>
+          <DropdownMenuLink href="https://blog.helios.finance/">Blog</DropdownMenuLink>
         </DropdownMenuGroup>
         <DropdownMenuLabel className="font-normal">Protocol</DropdownMenuLabel>
         <DropdownMenuGroup>
-          <DropdownMenuLink href="https://delegate.morpho.org/">Delegate</DropdownMenuLink>
-          <DropdownMenuLink href="https://rewards.morpho.org/">Rewards</DropdownMenuLink>
-          <DropdownMenuLink href="https://forum.morpho.org/">Forum</DropdownMenuLink>
-          <DropdownMenuLink href="https://vote.morpho.org/">Vote</DropdownMenuLink>
+          <DropdownMenuLink href="https://governance.helios.finance/">Governance</DropdownMenuLink>
+          <DropdownMenuLink href="https://rewards.helios.finance/">Rewards</DropdownMenuLink>
+          <DropdownMenuLink href="https://forum.helios.finance/">Forum</DropdownMenuLink>
           <DropdownMenuSub>
             <DropdownMenuSubTrigger className="text-tertiary-foreground py-1">Documentation</DropdownMenuSubTrigger>
             <DropdownMenuPortal>
               <DropdownMenuSubContent>
-                <DropdownMenuLink href={ADDRESSES_DOCUMENTATION}>Addresses</DropdownMenuLink>
+                <DropdownMenuLink href="https://docs.helios.finance/addresses">Addresses</DropdownMenuLink>
                 <DropdownMenuLink href={RISKS_DOCUMENTATION}>Risks</DropdownMenuLink>
-                <DropdownMenuLink href="https://docs.morpho.org/">More...</DropdownMenuLink>
+                <DropdownMenuLink href="https://docs.helios.finance/">More...</DropdownMenuLink>
               </DropdownMenuSubContent>
             </DropdownMenuPortal>
           </DropdownMenuSub>

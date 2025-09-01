@@ -1,4 +1,3 @@
-import WatermarkSvg from "@morpho-org/uikit/assets/powered-by-morpho.svg?react";
 import { Button } from "@morpho-org/uikit/components/shadcn/button";
 import { WalletMenu } from "@morpho-org/uikit/components/wallet-menu";
 import { CORE_DEPLOYMENTS } from "@morpho-org/uikit/lib/deployments";
@@ -10,7 +9,7 @@ import { useChains } from "wagmi";
 
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
-import { MorphoMenu } from "@/components/morpho-menu";
+import { HeliosMenu } from "@/components/helios-menu";
 import { RewardsButton } from "@/components/rewards-button";
 import { WelcomeModal } from "@/components/welcome-modal";
 import { APP_DETAILS, WORDMARK } from "@/lib/constants";
@@ -69,14 +68,7 @@ export default function Page() {
     <div className="bg-background">
       <Header className="flex items-center justify-between px-5 py-3" chainId={chain?.id}>
         <div className="text-primary-foreground flex items-center gap-4">
-          {WORDMARK.length > 0 ? (
-            <>
-              <img className="max-h-[24px]" src={WORDMARK} />
-              <WatermarkSvg height={24} className="text-primary-foreground/50 w-[170px] min-w-[170px]" />
-            </>
-          ) : (
-            <MorphoMenu />
-          )}
+          {WORDMARK.length > 0 ? <img className="max-h-[24px]" src={WORDMARK} /> : <HeliosMenu />}
           <div className="flex items-center gap-0.5 rounded-full bg-transparent p-1 md:gap-2">
             <Link to={SubPage.Earn} relative="path">
               <Button

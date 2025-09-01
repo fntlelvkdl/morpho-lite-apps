@@ -6,18 +6,26 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 :root {
-  --morpho-brand: hsl(219.3, 100%, 58%);
-  --morpho-active: hsl(218.9, 100%, 67.1%);
-  --morpho-error: hsl(348.1, 100%, 73.3%);
-  --morpho-yellow: hsl(35.9, 100%, 62%);
-  --morpho-valid: hsl(172.8, 48.9%, 43.7%);
+  /* Helios Finance Orange/Beige Theme */
+  --morpho-brand: #fff7f0; /* Sidebar beige for header/backgrounds */
+  --morpho-active: #f0e6d9; /* Slightly darker beige for hover states */
+
+  /* Helios Finance Secondary Colors */
+  --morpho-secondary: #f0e6d9; /* Light beige secondary */
+  --morpho-secondary-light: #f5f0e6; /* Very light beige */
+
+  /* Status Colors */
+  --morpho-error: #e53e3e; /* Red for errors */
+  --morpho-yellow: #f7931a; /* Bitcoin orange for warnings */
+  --morpho-valid: #2dc24e; /* Green for success */
   --morpho-banner: var(--morpho-active);
 
+  /* Helios Finance Light Theme Neutrals */
   --morpho-pearl: hsl(0, 0%, 100%);
-  --morpho-white: hsl(0, 0%, 98%);
-  --morpho-gray: rgb(51, 54, 58);
-  --morpho-dark: rgb(34, 37, 41);
-  --morpho-black: rgb(21, 24, 26);
+  --morpho-white: #ffffff;
+  --morpho-gray: #f5f5f0; /* Light gray/beige */
+  --morpho-dark: #4a3f36; /* Dark brown */
+  --morpho-black: #222; /* Almost black */
   --morpho-vanta: hsl(0, 0%, 0%);
 
   --allocation-0: var(--morpho-brand);
@@ -31,36 +39,36 @@
   --allocation-8: hsl(262.8, 66.7%, 70.6%);
   --allocation-9: hsl(277.2, 66.7%, 70.6%);
 
-  --background: var(--morpho-pearl);
-  --foreground: hsl(240 10% 3.9%);
+  --background: #f5eee7; /* Light beige background */
+  --foreground: #222; /* Dark text */
 
-  --card: var(--morpho-white);
-  --card-foreground: hsl(240 10% 3.9%);
+  --card: #ffffff; /* White card background */
+  --card-foreground: #222; /* Dark card text */
 
-  --popover: var(--card);
-  --popover-foreground: hsl(240 10% 3.9%);
+  --popover: #ffffff; /* White popover */
+  --popover-foreground: #222; /* Dark popover text */
 
-  --primary: hsl(240 5.9% 10%);
-  --primary-foreground: hsl(0 0% 98%);
+  --primary: #fff7f0; /* Helios sidebar beige for header */
+  --primary-foreground: #222222; /* Dark text on primary */
 
-  --secondary: hsl(240 4.8% 95.9%);
-  --secondary-foreground: hsl(240 5.9% 10%);
+  --secondary: #f0e6d9; /* Light beige secondary */
+  --secondary-foreground: #de741e; /* Orange text on secondary */
 
-  --muted: hsl(240 4.8% 95.9%);
-  --muted-foreground: hsl(240 3.8% 46.1%);
+  --muted: #f5f5f0; /* Light muted background */
+  --muted-foreground: #666666; /* Gray muted text */
 
-  --accent: hsl(240 4.8% 95.9%);
-  --accent-foreground: hsl(240 5.9% 10%);
+  --accent: #f0e6d9; /* Light beige accent */
+  --accent-foreground: #de741e; /* Orange accent text */
 
-  --destructive: hsl(0 84.2% 60.2%);
-  --destructive-foreground: hsl(0 0% 98%);
+  --destructive: #e53e3e; /* Red for errors */
+  --destructive-foreground: #ffffff;
 
-  --border: hsl(240 5.9% 90%);
-  --input: hsl(240 5.9% 90%);
-  --ring: hsl(240 10% 3.9%);
-  --navbar-interactive: hsl(220, 5.1%, 23.1%);
+  --border: rgba(0, 0, 0, 0.1); /* Light borders */
+  --input: rgba(0, 0, 0, 0.1); /* Input borders */
+  --ring: rgba(222, 116, 30, 0.5); /* Orange focus ring */
+  --navbar-interactive: #de741e;
 
-  --radius: 0.6rem;
+  --radius: 0.5rem; /* Standard border radius */
 
   /* Chart (light) */
   --chart-1: hsl(12 76% 61%);
@@ -81,20 +89,20 @@
 }
 
 .dark {
-  --background: var(--morpho-black);
-  --foreground: var(--morpho-pearl);
+  --background: #1a1a1a; /* Dark background */
+  --foreground: #f0f0f0; /* Light text */
 
-  --card: var(--morpho-gray);
-  --card-foreground: color-mix(in hsl, var(--morpho-pearl), transparent 10%);
+  --card: #2d2d2d; /* Dark card background */
+  --card-foreground: #f0f0f0; /* Light text */
 
-  --popover: var(--card);
-  --popover-foreground: var(--card-foreground);
+  --popover: #2d2d2d; /* Dark popover */
+  --popover-foreground: #f0f0f0; /* Light text */
 
-  --primary: var(--morpho-dark);
-  --primary-foreground: color-mix(in hsl, var(--morpho-pearl), transparent 10%);
+  --primary: #e68a2e; /* Lighter orange for dark mode */
+  --primary-foreground: #ffffff;
 
-  --secondary: hsla(0, 0%, 98%, 0.1);
-  --secondary-foreground: color-mix(in hsl, var(--morpho-pearl), transparent 30%);
+  --secondary: #3a332a; /* Dark brown secondary */
+  --secondary-foreground: #e68a2e; /* Orange text */
 
   --tertiary: hsla(0, 0%, 98%, 0.1);
   --tertiary-foreground: color-mix(in hsl, var(--morpho-pearl), transparent 50%);
@@ -216,6 +224,14 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+
+  /* Table header text color fix for orange background */
+  .bg-primary th[data-slot="table-head"],
+  .bg-morpho-brand th[data-slot="table-head"],
+  [style*="background-color: rgb(222, 116, 30)"] th[data-slot="table-head"],
+  [style*="background: rgb(222, 116, 30)"] th[data-slot="table-head"] {
+    color: white !important;
   }
 }
 

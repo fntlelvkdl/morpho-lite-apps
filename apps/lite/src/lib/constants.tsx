@@ -5,13 +5,13 @@ import { optimism, plumeMainnet, polygon, worldchain } from "wagmi/chains";
 
 export const APP_DETAILS = {
   // NOTE: Should always match the title in `index.html` (won't break anything, but should be correct)
-  name: import.meta.env.VITE_APP_TITLE,
-  description: "A minimal and open-source version of the main Morpho App",
-  url: "https://lite.morpho.org",
+  name: import.meta.env.VITE_APP_TITLE || "Helios Finance",
+  description: "Decentralized lending and borrowing platform",
+  url: "https://helios.finance",
   icon: "/favicon.svg",
 };
 
-export const WORDMARK = ""; // Replace with "/your-wordmark.svg" to customize interface
+export const WORDMARK = "/helios-logo.png"; // Helios Finance wordmark
 
 export const MIN_TIMELOCK = 3 * 24 * 60 * 60; // For filtering vaults
 
@@ -19,9 +19,9 @@ export const DEFAULT_CHAIN = plumeMainnet;
 
 export const TRANSACTION_DATA_SUFFIX = "0x117E"; // (L I T E)
 
-export const TERMS_OF_USE = "https://cdn.morpho.org/documents/Morpho_Terms_of_Use.pdf";
-export const RISKS_DOCUMENTATION = "https://docs.morpho.org/learn/resources/risks/";
-export const ADDRESSES_DOCUMENTATION = "https://docs.morpho.org/getting-started/resources/addresses/";
+export const TERMS_OF_USE = "https://helios.finance/terms";
+export const RISKS_DOCUMENTATION = "https://docs.helios.finance/risks/";
+export const ADDRESSES_DOCUMENTATION = "https://docs.helios.finance/addresses";
 export const SHARED_LIQUIDITY_DOCUMENTATION = "https://docs.morpho.org/build/borrow/concepts/public-allocator";
 
 export const BANNERS: Record<keyof Deployments, { color: string; text: ReactNode }> = {

@@ -45,13 +45,13 @@ function App({ children, wagmiConfig = defaultWagmiConfig }: { children: ReactNo
       <PersistQueryClientProvider client={queryClient} persistOptions={{ persister, buster: "v1" }}>
         <ConnectKitProvider
           theme="auto"
-          mode="dark"
+          mode="light"
           options={{
             disclaimer: (
               <span>
                 By connecting, you agree you have read the{" "}
                 <a href={TERMS_OF_USE} rel="noopener noreferrer" target="_blank">
-                  Morpho Terms of Use
+                  Helios Finance Terms of Use
                 </a>{" "}
                 and understand the associated risks.
               </span>

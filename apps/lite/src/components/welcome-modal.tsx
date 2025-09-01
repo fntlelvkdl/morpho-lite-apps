@@ -24,23 +24,18 @@ export function WelcomeModal() {
         <AlertDialogHeader>
           <AlertDialogTitle className="mb-3 text-2xl font-light">Welcome!</AlertDialogTitle>
           <AlertDialogDescription className="bg-secondary text-secondary-foreground rounded-lg p-4 font-light">
-            You are using Morpho Lite.
+            You are using Helios Finance.
             <br />
             <br />
-            This streamlined app gives you access to core features—supply in vaults and borrow from markets—but excludes
-            some main‑app features, data, and content. Learn more{" "}
-            <a
-              className="underline"
-              href="https://morpho.org/blog/introducing-morpho-lite/"
-              rel="noopener noreferrer"
-              target="_blank"
-            >
+            This streamlined app gives you access to core features—supply in vaults and borrow from markets—with a focus
+            on simplicity and efficiency. Learn more{" "}
+            <a className="underline" href="https://helios.finance/about" rel="noopener noreferrer" target="_blank">
               here
             </a>
             .
             <br />
             <br />
-            By continuing, you agree to Morpho's{" "}
+            By continuing, you agree to Helios Finance's{" "}
             <a className="underline" href={TERMS_OF_USE} rel="noopener noreferrer" target="_blank">
               Terms of Use
             </a>
