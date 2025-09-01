@@ -226,12 +226,12 @@
     @apply bg-background text-foreground;
   }
 
-  /* Table header text color fix for orange background */
+  /* Table header text color fix for beige background */
   .bg-primary th[data-slot="table-head"],
   .bg-morpho-brand th[data-slot="table-head"],
-  [style*="background-color: rgb(222, 116, 30)"] th[data-slot="table-head"],
-  [style*="background: rgb(222, 116, 30)"] th[data-slot="table-head"] {
-    color: white !important;
+  thead[data-slot="table-header"].bg-primary th[data-slot="table-head"],
+  [style*="background-color: rgb(255, 247, 240)"] th[data-slot="table-head"] {
+    color: #222222 !important;
   }
 }
 

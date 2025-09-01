@@ -12,7 +12,7 @@ import { Header } from "@/components/header";
 import { HeliosMenu } from "@/components/helios-menu";
 import { RewardsButton } from "@/components/rewards-button";
 import { WelcomeModal } from "@/components/welcome-modal";
-import { APP_DETAILS, WORDMARK } from "@/lib/constants";
+import { APP_DETAILS } from "@/lib/constants";
 
 enum SubPage {
   Earn = "earn",
@@ -68,7 +68,7 @@ export default function Page() {
     <div className="bg-background">
       <Header className="flex items-center justify-between px-5 py-3" chainId={chain?.id}>
         <div className="text-primary-foreground flex items-center gap-4">
-          {WORDMARK.length > 0 ? <img className="max-h-[24px]" src={WORDMARK} /> : <HeliosMenu />}
+          <HeliosMenu />
           <div className="flex items-center gap-0.5 rounded-full bg-transparent p-1 md:gap-2">
             <Link to={SubPage.Earn} relative="path">
               <Button

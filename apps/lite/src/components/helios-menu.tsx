@@ -31,12 +31,17 @@ export function HeliosMenu() {
         <div className="text-primary-foreground flex cursor-pointer items-center gap-2">
           <div className="flex items-center gap-2">
             <HeliosLogo size={28} />
-            <span className="hidden text-lg font-bold md:block">Helios Finance</span>
+            <span className="text-2xl font-bold text-[#de741e]">Helios</span>
           </div>
           <ChevronDown className="h-4 w-4" />
         </div>
       </DropdownMenuTrigger>
-      <DropdownMenuContent sideOffset={30} alignOffset={0} align="start" className="bg-card w-56 rounded-2xl p-2">
+      <DropdownMenuContent
+        sideOffset={30}
+        alignOffset={0}
+        align="start"
+        className="z-[100] w-56 rounded-2xl border border-gray-200 bg-white p-2 shadow-lg"
+      >
         <DropdownMenuLabel className="font-normal">Platform</DropdownMenuLabel>
         <DropdownMenuGroup>
           <DropdownMenuLink href="https://helios.finance/">Website</DropdownMenuLink>
